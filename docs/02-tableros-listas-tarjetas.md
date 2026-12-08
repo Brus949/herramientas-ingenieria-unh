@@ -1,0 +1,15 @@
+# Tableros, listas y tarjetas
+
+## Tablero
+Espacio principal de un proyecto. Se crea con "Crear tablero".
+
+## Listas
+Columnas que representan etapas: Por hacer, En proceso, Hecho.
+
+## Tarjetas
+Cada tarea del proyecto. Pueden tener etiquetas, fecha límite y checklist.
+
+## Ejemplo aplicado
+Tablero para planificar la construcción de un puente a escala.
+
+## Autor: @Brus949
