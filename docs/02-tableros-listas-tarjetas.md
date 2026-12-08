@@ -13,3 +13,7 @@ Cada tarea del proyecto. Pueden tener etiquetas, fecha límite y checklist.
 Tablero para planificar la construcción de un puente a escala.
 
 ## Autor: @Brus949
+
+## Etiquetas y fechas límite
+- Las etiquetas son marcas de color para clasificar tarjetas (por ejemplo: urgente, diseño, cálculo).
+- La fecha límite se asigna desde la tarjeta y avisa cuando una tarea está por vencer.
